@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>O meu Portefólio</title>
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<header class="barra-topo">
+<h1>O MEU PORTEFÓLIO</h1>
+<button class="botao-tema" id="alternarTema">Modo Claro 🌝</button>
+<nav class="menu-topo">
+<a href="#inicio" class="aba-link">Início</a>
+<a href="#sobre" class="aba-link">Sobre Mim</a>
+<a href="#projetos" class="aba-link">Projetos</a>
+<a href="#contacto" class="aba-link">Contacto</a>
+</nav>
+</header>
+<main class="conteudo">
+<section id="inicio">
+<h3>Bem-vindo!</h3>
+<p>Olá! Este é o meu espaço digital. Aqui podes conhecer um pouco mais sobre quem eu sou, os projetos que realizei.</p>
+<p style="margin-top: 10px; color: #888888;">Navega pelas abas acima para explorar o site.</p>
+</section>
+<section id="sobre">
+<h3>Sobre mim</h3>
+<ul>
+<li><strong>Nome:</strong> Nuno Antunes</li>
+<li><strong>Profissão:</strong> Estudante</li>
+<li><strong>Habilidades:</strong> HTML, CSS, C++.</li>
+</ul>
+<p>Atualmente a dar os primeiros passos no desenvolvimento web e a descobrir novas formas de criar coisas interessantes na internet.</p>
+</section>
+<section id="projetos">
+<h3>Os meus Projetos</h3>
+<p>Ainda estou a preparar o meu terreno! Brevemente irás ver aqui listados os meus principais trabalhos, aplicações e ideias malucas.</p>
+<ul style="margin-top: 15px; list-style-type: square;">
+<li><strong>1 Projeto:</strong> Este portefólio.</li>
+<li><strong>2 Projeto:</strong> Próxima grande ideia (Em desenvolvimento).</li>
+</ul>
+</section>
+<section id="contacto">
+<!--uf7ff7 -->
+    <h3>Contacto</h3>
+ 
+<p>Queres falar comigo ou deixar uma mensagem? Preenche o formulário abaixo:</p>
+<form action="#" method="POST" style="margin-top: 15px;">
+<label><strong>O teu Nome:</strong></label>
+<input type="text" class="campo-contacto" placeholder="Escreve o teu nome">
+<label><strong>Mensagem:</strong></label>
+<textarea class="campo-contacto" rows="4" placeholder="Escreve a tua mensagem aqui..."></textarea>
+<button type="submit" class="botao">Enviar Mensagem</button>
+</form>
+</section>
+</main>
+<script>
+ 
+        const botaoTema = document.getElementById('alternarTema');
+ 
+        botaoTema.addEventListener('click', () => {
+ 
+            document.body.classList.toggle('modo-claro');
+ 
+            if (document.body.classList.contains('modo-claro')) {
+ 
+                botaoTema.textContent = 'Modo Escuro🌚';
+ 
+            } else {
+ 
+                botaoTema.textContent = 'Modo Claro 🌝';
+ 
+            }
+ 
+        });
+</script>
+</body>
+</html>
+ 

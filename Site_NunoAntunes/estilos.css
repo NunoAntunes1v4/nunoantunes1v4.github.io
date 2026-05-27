@@ -1,0 +1,281 @@
+/* Reset de margens padrão do navegador */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+ 
+/* Garante que o deslize até à secção seja suave */
+html {
+    scroll-behavior: smooth;
+}
+ 
+/* PADRÃO: MODO ESCURO */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #111111; /* Fundo totalmente preto */
+    transition: background-color 0.3s ease;
+}
+ 
+/* Barra de topo fixa no ecrã (Modo Escuro) */
+.barra-topo {
+    position: fixed;
+    top: 0;
+    left: 0;
+    background-color: #222222;
+    /* Bolinhas claras para o modo escuro */
+    
+    background-image: radial-gradient(rgba(255, 255, 255, 0.1) 1px, transparent 0),
+                      radial-gradient(rgba(255, 255, 255, 0.1) 1px, transparent 0);
+    background-size: 16px 16px;
+    background-position: 0 0, 8px 8px;
+    border-bottom: 3px solid #0076ff; /* Linha azul viva */
+    padding: 20px 0 15px 0;
+    text-align: center;
+    width: 100%;
+    z-index: 1000;
+    transition: all 0.3s ease;
+}
+ 
+.barra-topo h1 {
+    color: #fff;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+    font-size: 24px; /* Tamanho base responsivo */
+    padding: 0 60px; /* Evita que o texto choque com o botão do tema */
+}
+ 
+/* Botão de Alternar Modo (Escuro/Claro) */
+.botao-tema {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    background-color: #0076ff;
+    color: white;
+    border: 2px solid #003da1;
+    padding: 6px 12px;
+    font-size: 12px;
+    font-weight: bold;
+    border-radius: 20px;
+    cursor: pointer;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+    transition: all 0.2s ease;
+}
+ 
+.botao-tema:hover {
+    background-color: #0056b3;
+    transform: scale(1.05);
+}
+ 
+/* Menu de abas/botões no topo */
+.menu-topo {
+    margin-top: 5px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px; /* Espaçamento moderno entre os links */
+    padding: 0 10px;
+}
+ 
+.aba-link {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    padding: 8px 14px; /* Um pouco mais de área de clique para dedos */
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 4px;
+    background-color: rgba(255, 255, 255, 0.1);
+    transition: background 0.2s ease;
+}
+ 
+.aba-link:hover {
+    background-color: #0076ff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+ 
+/* Contentor do conteúdo principal */
+.conteudo {
+    width: 100%;
+    max-width: 650px;
+    margin: 180px auto 80px auto; /* Aumentado ligeiramente para dar ar */
+    padding: 0 20px;
+}
+ 
+/* Estilo das caixas no Modo Escuro */
+section {
+    background-color: #222222;
+    color: #e0e0e0;            
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+    margin-bottom: 40px;
+    scroll-margin-top: 190px; /* Ajustado para não tapar o título ao clicar no menu */
+    transition: all 0.3s ease;
+}
+ 
+/* Palavras e títulos em azul no modo escuro */
+h3 {
+    color: #0076ff;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #111111;
+    padding-bottom: 5px;
+    transition: all 0.3s ease;
+}
+ 
+strong {
+    color: #ffffff;
+    transition: color 0.3s ease;
+}
+ 
+ul {
+    padding-left: 20px;
+    margin-bottom: 15px;
+}
+ 
+li {
+    margin-bottom: 8px;
+}
+ 
+/* Aba de contacto */
+.campo-contacto {
+    width: 100%;
+    padding: 10px; /* Melhorado para mobile */
+    margin: 8px 0 15px 0;
+    border: 1px solid #111111;
+    background-color: #333333;
+    color: white;
+    border-radius: 4px;
+    font-family: inherit;
+    transition: all 0.3s ease;
+}
+ 
+.campo-contacto::placeholder {
+    color: #888888;
+}
+ 
+/* Botão da Aba contacto */
+.botao {
+    display: inline-block;
+    background-color: #0076ff;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    border: 2px solid #222222;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+    transition: all 0.2s ease;
+    cursor: pointer;
+    text-align: center;
+}
+ 
+.botao:hover {
+    background-color: #0056b3;
+    border-color: #002b73;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.4);
+}
+ 
+/* =======================================================
+   ESTILOS PARA O MODO CLARO
+======================================================= */
+body.modo-claro {
+    background-color: #ffffff;
+}
+ 
+body.modo-claro .barra-topo {
+    background-color: #0076ff;
+    background-image: radial-gradient(rgba(17, 17, 17, 0.15) 1px, transparent 0),
+                      radial-gradient(rgba(17, 17, 17, 0.15) 1px, transparent 0);
+    background-size: 16px 16px;
+    background-position: 0 0, 8px 8px;
+    border-bottom: 3px solid #111111;
+}
+ 
+body.modo-claro .barra-topo h1 {
+    color: #FFFFFF;
+    text-shadow: none;
+}
+ 
+body.modo-claro .aba-link {
+    color: #FFFFFF;
+    background-color: rgba(0, 0, 0, 0.05);
+}
+ 
+body.modo-claro .aba-link:hover {
+    color: white;
+    background-color: #222222;
+}
+ 
+body.modo-claro section {
+    background-color: #222222;
+    color: #e0e0e0;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+}
+ 
+body.modo-claro h3 {
+    color: #0076ff;
+    border-bottom: 2px solid #0076ff;
+}
+ 
+body.modo-claro .botao {
+    background-color: #0076ff;
+    color: #ffffff;            
+    border: 2px solid #222222;  
+}
+ 
+body.modo-claro .botao:hover {
+    background-color: #002b73;
+    color: #0076ff;
+}
+ 
+body.modo-claro .botao-tema {
+    background-color: #0076ff;
+    border-color: #111111;
+}
+ 
+ 
+/* =======================================================
+   MEDIA QUERIES (RESPONSIVIDADE)
+======================================================= */
+ 
+/* Para Tablets e Smartphones (Ecrãs até 768px) */
+@media (max-width: 768px) {
+    .barra-topo {
+        position: relative; /* Deixa de ser fixa para não roubar espaço crucial no ecrã */
+        padding: 60px 15px 20px 15px; /* Abre espaço no topo para o botão absoluto */
+    }
+ 
+    .botao-tema {
+        top: 15px;
+        right: 50%;
+        transform: translateX(50%); /* Centra o botão do tema no topo em ecrãs pequenos */
+        position: absolute;
+    }
+   
+    .botao-tema:hover {
+        transform: translateX(50%) scale(1.05); /* Mantém o alinhamento no hover */
+    }
+ 
+    .barra-topo h1 {
+        font-size: 20px; /* Texto ligeiramente menor */
+        padding: 0;
+    }
+ 
+    .conteudo {
+        margin-top: 30px; /* Como a barra já não é fixa, o conteúdo não precisa de um margin gigante topo */
+    }
+ 
+    section {
+        padding: 20px; /* Menos preenchimento interno para aproveitar o ecrã */
+        margin-bottom: 25px;
+        scroll-margin-top: 20px; /* Ajuste do scroll suave para a nova realidade não-fixa */
+    }
+ 
+    .botao {
+        width: 100%; /* O botão de contacto passa a ocupar a largura toda (muito melhor para polegares) */
+    }
+}
